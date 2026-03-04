@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>English Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+  <div id="loginScreen">
+    <h2>English Quest</h2>
+    <input type="text" id="nickname" placeholder="Enter your nickname">
+    <button onclick="startGame()">Start</button>
+  </div>
+
+  <div id="modeScreen" class="hidden">
+    <h2>Select Mode</h2>
+    <button onclick="selectMode('Easy')">Easy Mode</button>
+    <button onclick="selectMode('Hard')">Hard Mode</button>
+  </div>
+
+  <div id="gameScreen" class="hidden">
+    <h2 id="playerName"></h2>
+
+    <div class="stats">
+      ❤️ <span id="hp"></span>
+      | Level: <span id="level"></span>
+      | INT: <span id="int"></span>
+      | Score: <span id="score"></span>
+    </div>
+
+    <div class="xp-bar">
+      <div class="xp-fill" id="xpFill"></div>
+    </div>
+
+    <div id="timer">Time: 10</div>
+
+    <div id="question"></div>
+    <div id="answers"></div>
+    <div id="message" class="message"></div>
+  </div>
+
+
+  <div id="resultScreen" class="hidden">
+  <h2>Game Over</h2>
+  <div id="finalStats"></div>
+  <button onclick="downloadResult()">Download Result (.txt)</button>
+  <button onclick="restartGame()">Play Again</button>
+</div>
+
+</div>
+
+<script src="logic.js"></script>
+</body>
+</html>
